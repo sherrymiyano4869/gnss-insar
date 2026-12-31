@@ -1,0 +1,12 @@
+# InSAR rasters (LiCSBAS outputs, large)
+data/Asc/
+data/Desc/
+
+# real GNSS table (not redistributed); synthetic data are in data/sample
+data/GNSS/GNSS_data.txt
+
+output/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*:Zone.Identifier
